@@ -33,8 +33,9 @@
 
 ### 📊 GitHub İstatistikleri
 
-<p align="center">
+<p align="left">
   <img height="155em" src="https://github-readme-stats.vercel.app/api?username=ozgurkoraymelek&show_icons=true&bg_color=45,0d1117,1c1917,451a03&title_color=facc15&icon_color=facc15&text_color=e7e5e4&ring_color=facc15&border_color=713f12&border_radius=8" />
+     
   <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozgurkoraymelek&layout=compact&bg_color=45,0d1117,1c1917,451a03&title_color=facc15&text_color=e7e5e4&border_color=713f12&border_radius=8" />
 </p>
 
