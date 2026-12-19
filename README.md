@@ -36,6 +36,16 @@
 
 ---
 
+### 🐍 Katkı Animasyonu
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ozgurkoraymelek/ozgurkoraymelek/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ozgurkoraymelek/ozgurkoraymelek/output/github-contribution-grid-snake.svg" />
+  <img alt="github-snake" src="https://raw.githubusercontent.com/ozgurkoraymelek/ozgurkoraymelek/output/github-contribution-grid-snake.svg" />
+</picture>
+
+---
+
 ### 📫 İletişim
 
 Eğitim geçmişim, sertifikalarım ve daha fazlası için [LinkedIn profilimi](https://www.linkedin.com/in/özgür-koray-melek-534714381/) ziyaret edebilirsin.
