@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e293b&height=160§ion=header&text=Ozgur%20Koray%20Melek&fontSize=38&fontColor=e2e8f0&animation=fadeIn&fontAlignY=40" width="100%" />
+</p>
+
 # Merhaba, ben Özgür Koray Melek 👋
 
 **Karamanoğlu Mehmetbey Üniversitesi**'nde Bilgisayar Mühendisliği 2. sınıf öğrencisiyim. Yazılım geliştirme alanında kendimi geliştiriyor ve farklı disiplinlerde projeler üretmeye odaklanıyorum.
