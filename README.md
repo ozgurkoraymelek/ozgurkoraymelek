@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,100:1e293b&height=160§ion=header&text=Ozgur%20Koray%20Melek&fontSize=38&fontColor=e2e8f0&animation=fadeIn&fontAlignY=40" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:0d1117,50:1c1917,100:422006&height=175§ion=header&text=Ozgur%20Koray%20Melek&fontSize=40&fontColor=facc15&desc=Computer%20Engineering%20Student&descSize=15&descColor=e7e5e4&descAlignY=63&fontAlignY=40&animation=fadeIn" width="100%" />
 </p>
 
 # Merhaba, ben Özgür Koray Melek 👋
@@ -33,9 +33,9 @@
 
 ### 📊 GitHub İstatistikleri
 
-<p align="left">
-  <img height="155em" src="https://github-readme-stats.vercel.app/api?username=ozgurkoraymelek&show_icons=true&theme=tokyonight&hide_border=true" />
-  <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozgurkoraymelek&layout=compact&theme=tokyonight&hide_border=true" />
+<p align="center">
+  <img height="155em" src="https://github-readme-stats.vercel.app/api?username=ozgurkoraymelek&show_icons=true&bg_color=45,0d1117,1c1917,451a03&title_color=facc15&icon_color=facc15&text_color=e7e5e4&ring_color=facc15&border_color=713f12&border_radius=8" />
+  <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozgurkoraymelek&layout=compact&bg_color=45,0d1117,1c1917,451a03&title_color=facc15&text_color=e7e5e4&border_color=713f12&border_radius=8" />
 </p>
 
 ---
