@@ -1,16 +1,50 @@
-## Hi there 👋
+# Merhaba, ben Özgür Koray Melek 👋
 
-<!--
-**ozgurkoraymelek/ozgurkoraymelek** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Karamanoğlu Mehmetbey Üniversitesi**'nde Bilgisayar Mühendisliği 2. sınıf öğrencisiyim. Yazılım geliştirme alanında kendimi geliştiriyor ve farklı disiplinlerde projeler üretmeye odaklanıyorum.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Kullandığım Teknolojiler & Araçlar
+
+<p align="left">
+  <img src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
+  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge&logo=c-sharp&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQLite-003B57?style=for-the-badge&logo=sqlite&logoColor=white" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+</p>
+
+---
+
+### 🚀 Öne Çıkan Proje
+
+* **[ShelfLog](https://github.com/ozgurkoraymelek/ShelfLog)** — Python, Flask ve SQLite ile geliştirilmiş kişisel kütüphane ve okuma analizi web uygulaması *(Harvard CS50x 2026 Final Project)*.
+
+---
+
+### 📊 GitHub İstatistikleri
+
+<p align="left">
+  <img height="155em" src="https://github-readme-stats.vercel.app/api?username=ozgurkoraymelek&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="155em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ozgurkoraymelek&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+### 📫 İletişim
+
+Eğitim geçmişim, sertifikalarım ve daha fazlası için [LinkedIn profilimi](https://www.linkedin.com/in/KULLANICI_ADIN) ziyaret edebilirsin.
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/özgür-koray-melek-534714381/" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="mailto:ozgurkoraymelekiletisim@gmail.com" target="_blank">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" />
+  </a>
+</p>
