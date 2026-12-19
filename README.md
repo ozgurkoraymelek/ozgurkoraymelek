@@ -38,7 +38,7 @@
 
 ### 📫 İletişim
 
-Eğitim geçmişim, sertifikalarım ve daha fazlası için [LinkedIn profilimi](https://www.linkedin.com/in/KULLANICI_ADIN) ziyaret edebilirsin.
+Eğitim geçmişim, sertifikalarım ve daha fazlası için [LinkedIn profilimi](https://www.linkedin.com/in/özgür-koray-melek-534714381/) ziyaret edebilirsin.
 
 <p align="left">
   <a href="https://www.linkedin.com/in/özgür-koray-melek-534714381/" target="_blank">
