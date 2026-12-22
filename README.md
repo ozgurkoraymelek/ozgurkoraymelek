@@ -28,6 +28,7 @@
 ### 🚀 Öne Çıkan Proje
 
 * **[ShelfLog](https://github.com/ozgurkoraymelek/ShelfLog)** — Python, Flask ve SQLite ile geliştirilmiş kişisel kütüphane ve okuma analizi web uygulaması *(Harvard CS50x 2026 Final Project)*.
+* **[AslanTeknik](https://github.com/ozgurkoraymelek/aslan-teknik-showcase)** — Beyaz eşya ve HVAC teknisyenleri için çevrimdışı TR/EN arıza kodu asistanının tanıtım videosu ve örnek JSON şeması *(kaynak kod ve veri seti paylaşılmamaktadır)*.
 
 ---
 
